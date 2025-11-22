@@ -1,0 +1,30 @@
+
+POLÍTICAS DE FACTURAS - EMPRESA XYZ
+
+1. FORMATO DE NIT
+   - El NIT debe tener formato: XXX.XXX.XXX-X
+   - Debe estar registrado en el catálogo de proveedores
+
+2. IMPUESTO AL VALOR AGREGADO (IVA)
+   - El IVA estándar es del 19%
+   - Productos exentos: 0%
+   - Alimentos básicos: 5%
+
+3. FECHAS VÁLIDAS
+   - Las facturas no pueden tener fecha futura
+   - Las facturas deben ser del periodo fiscal actual
+   - Fecha máxima de antigüedad: 90 días
+
+4. TOTALES
+   - El total debe ser exactamente: Subtotal + IVA
+   - Se permite margen de error de $10 por redondeo
+
+5. PROVEEDORES APROBADOS
+   - Todos los proveedores deben estar en el catálogo
+   - Se requiere verificación anual de documentos
+   - NIT debe coincidir con registros
+
+6. VALIDACIÓN DE ITEMS
+   - Cada ítem debe tener descripción clara
+   - Cantidad debe ser número entero positivo
+   - Precio unitario debe ser coherente con catálogo

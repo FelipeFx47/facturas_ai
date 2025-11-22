@@ -1,0 +1,82 @@
+# requirements.txt
+# Dependencias del Proyecto de Extracción de Facturas
+
+# ============================================
+# CORE - Obligatorias
+# ============================================
+pillow>=10.0.0              # Manejo de imágenes
+pytesseract>=0.3.10         # OCR con Tesseract
+opencv-python>=4.8.0        # Procesamiento de imágenes
+numpy>=1.24.0               # Operaciones numéricas
+
+# ============================================
+# OCR & LAYOUT - Recomendadas
+# ============================================
+# easyocr>=1.7.0            # OCR alternativo (más pesado)
+# doctr>=0.7.0              # Document Text Recognition
+# paddleocr>=2.7.0          # OCR de Paddle
+
+# ============================================
+# PDF & DOCUMENTOS
+# ============================================
+PyPDF2>=3.0.0               # Lectura de PDFs
+python-docx>=1.0.0          # Lectura de DOCX
+# pdfplumber>=0.10.0        # Extracción de tablas en PDFs
+# camelot-py>=0.11.0        # Extracción avanzada de tablas
+
+# ============================================
+# LLM - Opcionales pero recomendadas
+# ============================================
+openai>=1.0.0               # API de OpenAI (GPT)
+# transformers>=4.35.0      # HuggingFace models (local)
+# torch>=2.0.0              # PyTorch (para transformers)
+
+# ============================================
+# RAG - Embeddings y Búsqueda
+# ============================================
+sentence-transformers>=2.2.0  # Embeddings multilingual
+faiss-cpu>=1.7.4             # Búsqueda vectorial
+# chromadb>=0.4.0            # Base de datos vectorial alternativa
+
+# ============================================
+# REPORTES
+# ============================================
+jinja2>=3.1.0               # Templates HTML
+# pdfkit>=1.0.0             # HTML a PDF (requiere wkhtmltopdf)
+# weasyprint>=60.0          # HTML a PDF alternativo
+
+# ============================================
+# UTILIDADES
+# ============================================
+scikit-image>=0.21.0        # Procesamiento adicional de imágenes
+tqdm>=4.65.0                # Barras de progreso
+
+# ============================================
+# DESARROLLO Y TESTING (Opcional)
+# ============================================
+# pytest>=7.4.0
+# black>=23.0.0             # Formateador de código
+# flake8>=6.0.0             # Linter
+
+
+# ============================================
+# NOTAS DE INSTALACIÓN
+# ============================================
+# 
+# 1. Instalar Tesseract OCR:
+#    - Windows: https://github.com/UB-Mannheim/tesseract/wiki
+#    - Linux: sudo apt-get install tesseract-ocr tesseract-ocr-spa
+#    - Mac: brew install tesseract tesseract-lang
+#
+# 2. Para instalar dependencias mínimas:
+#    pip install pillow pytesseract opencv-python numpy PyPDF2 python-docx jinja2
+#
+# 3. Para instalación completa con LLM y RAG:
+#    pip install -r requirements.txt
+#
+# 4. Para pdfkit (opcional):
+#    - Instalar wkhtmltopdf: https://wkhtmltopdf.org/downloads.html
+#    - Luego: pip install pdfkit
+#
+# 5. Variables de entorno necesarias:
+#    - OPENAI_API_KEY: para usar GPT (opcional)
